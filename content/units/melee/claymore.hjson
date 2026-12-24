@@ -7,3 +7,4 @@ outlineColor: 282C36
 health: 19700
 armor: 16
 hitSize: 22
+stepSound: mechStep
