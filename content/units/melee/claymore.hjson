@@ -91,4 +91,6 @@ weapons: [
       heatProgress: warmup
       heatColor: 53ed91
       }
+    ]
+   }
 ]
