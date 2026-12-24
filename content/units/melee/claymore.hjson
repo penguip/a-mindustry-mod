@@ -73,6 +73,8 @@ weapons: [
     rotate: "true"
     rotateSpeed: 5
     rotationLimit: 20
+    shootWarmupSpeed: 0.095
+    minWarmup: 0.99
     shoot: {
       type: ShootPattern
     }
