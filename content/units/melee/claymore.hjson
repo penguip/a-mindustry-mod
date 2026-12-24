@@ -86,8 +86,6 @@ weapons: [
     parts: [
       {
       suffix: -glow
-      moveRot: -20
-      rotation: -90
       layerOffset: 1
       progress: warmup
       heatProgress: warmup
