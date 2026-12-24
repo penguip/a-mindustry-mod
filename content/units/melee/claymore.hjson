@@ -24,7 +24,7 @@ weapons: [
         lifetime: 15
         baseLength: 2
         colorFrom: ffffff
-        colorTo: bda556
+        colorTo: 53ed91
         cone: -30
         interp: circleOut
         lenTo: 0
@@ -42,7 +42,7 @@ weapons: [
         type: ParticleEffect
         lifetime: 30
         colorFrom: ffffff
-        colorTo: bda556
+        colorTo: 53ed91
         cone: 70
         interp: circleOut
         lenFrom: 3
@@ -55,7 +55,7 @@ weapons: [
         type: ParticleEffect
         lifetime: 30
         colorFrom: ffffff
-        colorTo: bda556
+        colorTo: 53ed91
         cone: 0
         interp: circleOut
         length: 0
@@ -83,11 +83,12 @@ weapons: [
     top: "false"
     parts: [
       {
-      suffix: -blade
+      suffix: -glow
       moveRot: -20
       rotation: -90
-      layerOffset: -1
-      x: -2
-      y: -1
+      layerOffset: 1
       progress: warmup
+      heatProgress: warmup
+      heatColor: 53ed91
       }
+]
