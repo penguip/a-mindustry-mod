@@ -81,4 +81,13 @@ weapons: [
     x: 13
     shootSound: sword-attack
     top: "false"
-  }
+    parts: [
+      {
+      suffix: -blade
+      moveRot: -20
+      rotation: -90
+      layerOffset: -1
+      x: -2
+      y: -1
+      progress: warmup
+      }
