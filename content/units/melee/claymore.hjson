@@ -98,18 +98,20 @@ bullet: {
   spawnUnit: claymore-missile
   instantDisappear: true
 }
-reload: 175
+reload: 140
 name: claymore-salvo
 mirror: false
+shootWarmupSpeed: 0.095
+minWarmup: 0.99
 shoot: {
   type: shootBarrel
   barrels: [
-  -2,1,0
-  0,1,0
-  2,1, 0
+  -2,3,0
+  0,3,0
+  2,3, 0
   ]
   shots: 3
-  shotDelay: 10
+  shotDelay: 15
 }
 shootSound: shootMissileSmall
 inaccuracy: 0
