@@ -93,4 +93,36 @@ weapons: [
       }
     ]
    }
+   {
+bullet: {
+  spawnUnit: claymore-missile
+  instantDisappear: true
+}
+reload: 90
+shoot: {
+  type: shootBarrel
+  barrels: [
+  -2,1,0
+  0,1,0
+  2,1, 0
+  ]
+  shots: 3
+  shotDelay: 5
+}
+shootSound: shootMissileSmall
+inaccuracy: 0
+y: 0
+x: 15
+predictTarget: false
+shootCone: 361
+parts: [
+      {
+      suffix: -glow
+      layerOffset: 1
+      progress: warmup
+      heatProgress: warmup
+      heatColor: 53ed91
+      }
+    ]
+}
 ]
