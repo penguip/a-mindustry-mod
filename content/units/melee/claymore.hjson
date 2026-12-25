@@ -98,7 +98,7 @@ bullet: {
   spawnUnit: claymore-missile
   instantDisappear: true
 }
-reload: 90
+reload: 175
 shoot: {
   type: shootBarrel
   barrels: [
