@@ -99,6 +99,8 @@ bullet: {
   instantDisappear: true
 }
 reload: 175
+name: claymore-salvo
+mirror: false
 shoot: {
   type: shootBarrel
   barrels: [
@@ -112,7 +114,7 @@ shoot: {
 shootSound: shootMissileSmall
 inaccuracy: 0
 y: 0
-x: 15
+x: -15
 predictTarget: false
 shootCone: 361
 parts: [
