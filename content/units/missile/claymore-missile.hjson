@@ -20,8 +20,8 @@ targetUnderBlocks: false
 drawCell: false
 missileAccelTime: 30
 hidden: true
-trailColor: FFD37F
-engineColor: FFD37F
+trailColor: 53ed91
+engineColor: 53ed91
 engineSize: 1
 engineOffset: 3
 trailLength: 18
