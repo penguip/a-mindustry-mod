@@ -37,7 +37,6 @@ weapons: [
       type: ExplosionBulletType
       splashDamage: 68
       splashDamageRadius: 35
-      buildingDamageMultiplier: 0.1
       collidesAir: false
       }
   }
