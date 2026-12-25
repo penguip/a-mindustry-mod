@@ -1,6 +1,6 @@
 type: mech
 name: Claymore
-description: Fires a salvo of missles and anti-air flak. Blade also does more damage and extra bonus damage towards buildings.
+description: Fires a salvo of missles. Blade also does more damage and extra bonus damage towards buildings.
 speed: 0.5213
 flying: false
 outlineColor: 282C36
