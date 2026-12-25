@@ -107,7 +107,7 @@ shoot: {
   2,1, 0
   ]
   shots: 3
-  shotDelay: 5
+  shotDelay: 10
 }
 shootSound: shootMissileSmall
 inaccuracy: 0
