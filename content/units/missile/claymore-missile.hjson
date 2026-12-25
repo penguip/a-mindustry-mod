@@ -1,0 +1,44 @@
+type: missile
+template: MissileUnitType
+flying: true
+speed: 4
+outlineColor: 282C36
+physics: false
+lifetime: 50
+lowAltitude: true
+homingDelay: 0
+hitSize: 1
+targetable: false
+rotateSpeed: 5
+useUnitCap: false
+health: 280
+autoFindTarget: true
+circleTarget: false
+faceTarget: true
+targetAir: false
+targetUnderBlocks: false
+drawCell: false
+missileAccelTime: 30
+hidden: true
+trailColor: FFD37F
+engineColor: FFD37F
+engineSize: 1
+engineOffset: 3
+trailLength: 18
+fogRadius: 6
+weapons: [
+  {
+    reload: 1
+    shootOnDeath: true
+    mirror: true
+    shootCone: 360
+    shake: 10
+    bullet: {
+      type: ExplosionBulletType
+      splashDamage: 68
+      splashDamageRadius: 35
+      buildingDamageMultiplier: 0.1
+      collidesAir: false
+      }
+  }
+]
