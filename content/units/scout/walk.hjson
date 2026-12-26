@@ -329,3 +329,4 @@ yRand: 0
 ]
 research: scout-station
 researchCostMultiplier: 0
+databaseTag: special
