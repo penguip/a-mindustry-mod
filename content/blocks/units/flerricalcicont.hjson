@@ -1,0 +1,14 @@
+type: Junction
+size: 3
+customShadow: true
+placeablePlayer: false
+localizedName: Flerricalcicont
+description: A tightly packed composite of calcium, flesh, contrinum, and iron. Used in making T3 and above non-support special units(Melee, Detonator, and Scout).
+requirements: [
+  calcium/250
+  flesh/250
+  contrinum/250
+  iron/250
+]
+databaseTag: composites
+researchCostMultiplier: 1
