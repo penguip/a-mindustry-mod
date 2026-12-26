@@ -1,0 +1,14 @@
+type: Junction
+size: 3
+customShadow: true
+placeablePlayer: false
+localizedName: Material Source
+description: A tightly packed composite of yttrium, osmium, germanium, and silicon. Used in making T2 and above non-support special units(Melee, Detonator, and Scout).
+requirements: [
+  yttrium/250
+  osmium/250
+  gadolinium/250
+  silicon/250
+]
+databaseTag: unitpart
+researchCostMultiplier: 1
