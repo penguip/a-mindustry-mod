@@ -103,3 +103,4 @@ weapons: [
 ]
 range: 25
 maxRange: 25
+databaseTag: special
