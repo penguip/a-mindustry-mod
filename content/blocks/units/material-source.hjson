@@ -10,5 +10,5 @@ requirements: [
   gadolinium/250
   silicon/250
 ]
-databaseTag: unitpart
+databaseTag: composites
 researchCostMultiplier: 1
