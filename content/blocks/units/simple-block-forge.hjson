@@ -25,6 +25,7 @@ description:
     - Iron Wall
     - Large Iron Wall
     - Rail
+    - Material Source
 ''' 
 size: 3
 category: units
@@ -59,6 +60,7 @@ filter: [
   iron-wall
   iron-wall-large
   rail
+  material-source
 ]
 squareSprite: false
 conductivePower: true
