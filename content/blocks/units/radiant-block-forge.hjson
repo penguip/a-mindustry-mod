@@ -20,6 +20,7 @@ description:
     - Large Actinium Wall
     - Force Well
     - Monopolize
+    - Flerricalcicont
 ''' 
 size: 3
 category: units
@@ -51,6 +52,7 @@ filter: [
   actinium-wall-large
   force-well
   monopolize
+  ferricalcicont
 ]
 squareSprite: false
 conductivePower: true
