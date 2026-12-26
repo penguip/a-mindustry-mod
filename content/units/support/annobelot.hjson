@@ -59,3 +59,4 @@ weapons: [
 ]
 range: 75
 defaultCommand: repair
+databaseTag: special
