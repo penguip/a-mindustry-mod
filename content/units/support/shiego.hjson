@@ -23,3 +23,4 @@ commands: [
 ]
 mineWalls: true
 defaultCommand: mine
+databaseTag: special
