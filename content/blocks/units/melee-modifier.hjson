@@ -38,6 +38,19 @@ plans: [
     ]
     time: 4800
   }
+  {
+    type: AssemblerUnitPlan
+    unit: claymore
+    requirements: [
+      beepdustry-iron-wall-large/20
+      beepdustry-specialized-plastanium-wall/8
+      beepdustry-knife/10
+      beepdustry-berate/1
+      beepdustry-razor-edge/2
+      beepdustry-matter-clump/1
+    ]
+    time: 8640
+  }
 ]
 squareSprite: false
 consumes: {
