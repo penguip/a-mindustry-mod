@@ -1,0 +1,14 @@
+type: Junction
+size: 3
+customShadow: true
+placeablePlayer: false
+localizedName: Material Source
+description: A tightly packed, slightly unstable composite of zirconium, actinium, plastanium, and alloy of sakura. Used in making T4 and above non-support special units(Melee, Detonator, and Scout).
+requirements: [
+  zirconium/100
+  actinium/100
+  plastanium/100
+  alloy-of-sakura/100
+]
+databaseTag: composites
+researchCostMultiplier: 1
