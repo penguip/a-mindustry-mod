@@ -1,0 +1,12 @@
+type: Junction
+size: 3
+customShadow: true
+placeablePlayer: false
+localizedName: Razor Edge
+description: An extremely sharp blade, capable of cutting through most buildings like butter if enough thrust is applied. Used in producing Claymore and Tenacity.
+requirements: [
+  zirconium/20
+  iron/200
+]
+databaseTag: unitpart
+researchCostMultiplier: 1
