@@ -23,6 +23,8 @@ description:
     - Gravity Suspender
     - Sail Turbine
     - Tachyon Accelerator
+    - Razor Edge
+    - Matter Clump
 ''' 
 size: 3
 category: units
@@ -58,6 +60,8 @@ filter: [
   gravity-suspender
   sail-turbine
   tachyon-accelerator
+  razor-edge
+  matter-clump
 ]
 squareSprite: false
 conductivePower: true
