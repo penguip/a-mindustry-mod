@@ -27,6 +27,7 @@ description:
     - Gravity Suspender
     - Sail Turbine
     - Tachyon Accelerator
+    - Razor Edge
 ''' 
 size: 3
 category: units
@@ -66,6 +67,7 @@ filter: [
   sophisticated-ligament
   gravity-suspender
   tachyon-accelerator
+  razor-edge
 ]
 squareSprite: false
 conductivePower: true
