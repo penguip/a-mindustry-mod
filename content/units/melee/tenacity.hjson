@@ -1,0 +1,10 @@
+type: mech
+name: Tenacity
+description: Fires a barrage of close-range shockwaves. Charges up for a few seconds before relentlessly shredding most enemy targets, sacrificing the bonus building damage for an advantage towards units. Over time, the unit "overclocks" itself, permanently raising its speed and reload.
+speed: 0.4876
+flying: false
+outlineColor: 282C36
+health: 40000
+armor: 20
+hitSize: 28
+stepSound: mechStepHeavy
