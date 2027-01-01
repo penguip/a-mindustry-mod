@@ -8,3 +8,94 @@ health: 40000
 armor: 20
 hitSize: 28
 stepSound: mechStepHeavy
+weapons: [
+{
+    type: Weapon
+    bullet: {
+      type: RailBulletType
+      damage: 4000
+      lightRadius: 20
+      lightningType: damageLightning
+      range: 35
+      recoil: -65
+      shootEffect: {
+        type: ParticleEffect
+        lifetime: 15
+        baseLength: 2
+        colorFrom: ffffff
+        colorTo: 53ed91
+        cone: -30
+        interp: circleOut
+        lenTo: 0
+        length: -30
+        line: "true"
+        particles: 4
+        sizeInterp: linear
+        strokeFrom: 1.5
+      }
+      smokeEffect: none
+      statusDuration: 15
+      trailRotation: "true"
+      length: 130
+      pierceEffect: {
+        type: ParticleEffect
+        lifetime: 30
+        colorFrom: ffffff
+        colorTo: 53ed91
+        cone: 70
+        interp: circleOut
+        lenFrom: 3
+        lenTo: 1
+        line: "true"
+        particles: 4
+        strokeFrom: 1.6
+      }
+      pointEffect: {
+        type: ParticleEffect
+        lifetime: 30
+        colorFrom: ffffff
+        colorTo: 53ed91
+        cone: 0
+        interp: circleOut
+        length: 0
+        offset: -90
+        particles: 1
+        sizeFrom: 4.5
+        sizeInterp: pow5Out
+      }
+      pointEffectSpace: 6
+    }
+    name: tenacity-blade
+    recoil: -5
+    recoilTime: 50
+    reload: 800
+    shake: 15
+    rotate: "true"
+    rotateSpeed: 5
+    rotationLimit: 20
+    shootWarmupSpeed: 0.08
+    minWarmup: 0.99
+    shoot: {
+      type: ShootPattern
+      firstShotDelay: 210
+    }
+    shootCone: 50
+    mirror: false
+    x: 19
+    shootStatus: unmoving
+    shootStatusDuration: 220
+    chargeSound: charge-tenacity
+    shootSound: shoot-peril
+    top: "false"
+    parts: [
+      {
+      suffix: -glow
+      layerOffset: 1
+      progress: warmup
+      heatProgress: warmup
+      heatColor: 53ed91
+      }
+    ]
+   }
+   ]
+   databaseTag: special
