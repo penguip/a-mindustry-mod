@@ -36,7 +36,7 @@ weapons: [
       smokeEffect: none
       statusDuration: 15
       trailRotation: "true"
-      length: 130
+      length: 180
       pierceEffect: {
         type: ParticleEffect
         lifetime: 30
