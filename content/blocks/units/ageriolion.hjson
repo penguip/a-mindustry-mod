@@ -3,7 +3,7 @@ size: 3
 customShadow: true
 placeablePlayer: false
 localizedName: Ageriolion
-description: A tightly packed, constantly shifting composite of ageriolix. Used in making T4 and above non-support special units(Melee, Detonator, and Scout).
+description: A tightly packed, constantly shifting composite of ageriolix. Used in making T5 and above non-support special units(Melee, Detonator, and Scout).
 requirements: [
   ageriolix/100
 ]
