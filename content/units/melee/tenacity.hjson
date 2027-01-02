@@ -16,7 +16,7 @@ weapons: [
       type: RailBulletType
       damage: 3250
       status: reaving
-      statusDuration: 1200
+      statusDuration: 120
       lightRadius: 20
       lightningType: damageLightning
       range: 35
