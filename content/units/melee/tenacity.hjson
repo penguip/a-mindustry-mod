@@ -117,7 +117,6 @@ weapons: [
        backColor: 4cdb85
        frontColor: 53ed91
       }
-   }
    parts: [
       {
       suffix: -glow
@@ -129,5 +128,6 @@ weapons: [
     ]
     shootWarmupSpeed: 0.08
     minWarmup: 0.99
+    }
    ]
    databaseTag: special
