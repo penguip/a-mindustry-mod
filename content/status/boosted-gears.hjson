@@ -1,0 +1,5 @@
+localizedName: Boosted Gears
+description: A slight permanent speed and reload boost. Exclusive to Tenacity.
+speedMultiplier: 1.05
+reloadMultiplier: 1.05
+outline: false
