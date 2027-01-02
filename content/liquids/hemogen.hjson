@@ -2,14 +2,14 @@ colorFrom: ff0000
 colorTo: 9e554f
 color: 9e3e37
 localizedName: Hemogen
-description: A very dangerous liquid created from certain refining processes involving infernum. Capable of spreading into blood.
+description: A very dangerous liquid created from certain refining processes involving infernum. Capable of spreading into blood. Despite the danger it poses, it has several important uses.
 flammability: 0
 temperature: 1
 heatCapacity: 0
-viscosity: 0.95
+viscosity: 0.6
 explosiveness: 0
 boilPoint: 0.5
-status: hemorrhage
+effect: hemorrhage
 capPuddles: false
 spreadTarget: blood
 blockReactive: false
