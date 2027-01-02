@@ -9,6 +9,26 @@ health: 40000
 armor: 20
 hitSize: 28
 stepSound: mechStepHeavy
+abilities: [
+  {
+    type: StatusFieldAbility
+    effect: beepdustry-boosted-gears
+    reload: 600
+    range: 0.1
+  }
+  {
+    type: StatusFieldAbility
+    effect: beepdustry-accelerated-gears
+    reload: 1500
+    range: 0.1
+  }
+  {
+    type: StatusFieldAbility
+    effect: beepdustry-shifted-gears
+    reload: 4500
+    range: 0.1
+  }
+]
 weapons: [
 {
     type: Weapon
