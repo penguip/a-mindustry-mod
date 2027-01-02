@@ -1,7 +1,7 @@
 type: mech
 name: Tenacity
 description: Fires a barrage of close-range shockwaves. Charges up for a few seconds before relentlessly shredding most enemy targets, sacrificing the bonus building damage for an advantage towards units. Over time, the unit "overclocks" itself, permanently raising its speed and reload.
-details: Completely unnecessary references are in the non-support soecial T5s, be on the lookout for anything absolutely stupid.
+details: Completely unnecessary references are in the non-support special T5s, be on the lookout for anything absolutely stupid.
 speed: 0.4876
 flying: false
 outlineColor: 282C36
@@ -15,6 +15,8 @@ weapons: [
     bullet: {
       type: RailBulletType
       damage: 3250
+      status: reaving
+      statusDuration: 120
       lightRadius: 20
       lightningType: damageLightning
       range: 35
