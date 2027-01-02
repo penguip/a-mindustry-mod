@@ -3,5 +3,5 @@ description: Liquid energite that has been accelerated to the point of having an
 color: 80ffbd
 viscosity: 0.65
 heatCapacity: 1
-status: overcharged
+effect: overcharged
 shownPlanets: [keisuris]
