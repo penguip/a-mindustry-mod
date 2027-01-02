@@ -102,13 +102,16 @@ weapons: [
     name: tenacity-beamer
     mirror: false
     shootSound: shoot-tenacity
-    reload: 2
+    reload: 6
+    shootY: 5
     x: -20
     inaccuracy: 3.5
     bullet: {
        type: BasicBulletType
        speed: 10
        lifetime: 15
+       shootEffect: none
+       smokeEffect: none
        height: 5
        width: 5
        sprite: large-orb
