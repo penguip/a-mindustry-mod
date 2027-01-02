@@ -109,7 +109,7 @@ weapons: [
     bullet: {
        type: BasicBulletType
        speed: 10
-       lifetime: 15
+       lifetime: 18
        shootEffect: none
        smokeEffect: none
        height: 5
