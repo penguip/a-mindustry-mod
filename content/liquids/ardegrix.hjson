@@ -6,10 +6,10 @@ description: An extremely dangerous, explosive byproduct of the Energite Crucibl
 flammability: 1.2
 temperature: 1
 heatCapacity: 0
-viscosity: 0.99
+viscosity: 0.7
 explosiveness: 1.5
 boilPoint: 0.5
-status: hemorrhage
+effect: burning
 capPuddles: false
 spreadTarget: blood
 blockReactive: false
