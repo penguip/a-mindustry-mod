@@ -97,5 +97,37 @@ weapons: [
       }
     ]
    }
+   {
+     top: true
+    name: tenacity-beamer
+    mirror: false
+    shootSound: shoot-tenacity
+    reload: 2
+    x: -20
+    inaccuracy: 3.5
+    bullet: {
+       type: BasicBulletType
+       speed: 10
+       lifetime: 15
+       height: 5
+       width: 5
+       sprite: large-orb
+       damage: 8
+       armorMultiplier: 0.33
+       backColor: 4cdb85
+       frontColor: 53ed91
+      }
+   }
+   parts: [
+      {
+      suffix: -glow
+      layerOffset: 1
+      progress: warmup
+      heatProgress: warmup
+      heatColor: 53ed91
+      }
+    ]
+    shootWarmupSpeed: 0.08
+    minWarmup: 0.99
    ]
    databaseTag: special
