@@ -8,3 +8,4 @@ viscosity: 0.85
 temperature: 1
 color: de7f61
 research: water
+effect: melting
