@@ -1,0 +1,5 @@
+localizedName: Reaving
+description: Signature debuff of Tenacity. Decreases defense considerably and does high damage.
+healthMultiplier: 0.65
+damage: 1
+outline: false
