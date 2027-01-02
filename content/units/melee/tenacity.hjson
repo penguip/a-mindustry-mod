@@ -15,8 +15,6 @@ weapons: [
     bullet: {
       type: RailBulletType
       damage: 3250
-      status: reaving
-      statusDuration: 120
       lightRadius: 20
       lightningType: damageLightning
       range: 35
@@ -67,6 +65,8 @@ weapons: [
         sizeInterp: pow5Out
       }
       pointEffectSpace: 6
+      status: reaving
+      statusDuration: 120
     }
     name: tenacity-blade
     recoil: -5
@@ -118,6 +118,7 @@ weapons: [
        despawnEffect: {
        type: WaveEffect
        sides: 4
+       sizeTo: 25
        lifetime: 25
        rotation: 90
        colorTo: 41ba72
@@ -125,6 +126,8 @@ weapons: [
        hitEffect: {
        type: WaveEffect
        sides: 4
+       sizeTo: 25
+       rotation: 45
        lifetime: 25
        colorTo: 41ba72
        }
