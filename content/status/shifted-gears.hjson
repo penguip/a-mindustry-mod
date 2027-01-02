@@ -1,0 +1,7 @@
+localizedName: Shifted Gears
+description: A major permanent speed and reload boost. Exclusive to Tenacity, comes with a small amount of passive healing.
+speedMultiplier: 1.35
+reloadMultiplier: 1.35
+damage: -0.25
+outline: false
+details: Recommended to NEVER let an enemy Tenacity overclock itself this much.
