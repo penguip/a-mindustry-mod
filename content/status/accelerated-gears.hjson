@@ -1,0 +1,5 @@
+localizedName: Accelerated Gears
+description: A moderate permanent speed and reload boost. Exclusive to Tenacity.
+speedMultiplier: 1.15
+reloadMultiplier: 1.15
+outline: false
