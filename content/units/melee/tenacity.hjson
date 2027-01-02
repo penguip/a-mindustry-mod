@@ -104,15 +104,29 @@ weapons: [
     mirror: false
     shootSound: shoot-tenacity
     reload: 6
-    shootY: 5
+    shake: 5
+    shootY: 16
     x: -20
-    inaccuracy: 3.5
     bullet: {
        type: BasicBulletType
        speed: 10
        lifetime: 18
        shootEffect: none
        smokeEffect: none
+       despawnEffect: {
+       type: WaveEffect
+       sides: 4
+       lifetime: 25
+       rotation: 90
+       colorTo: 41ba72
+       }
+       hitEffect: {
+       type: WaveEffect
+       sides: 4
+       lifetime: 25
+       colorTo: 41ba72
+       }
+       despawnHit: true
        height: 5
        width: 5
        sprite: large-orb
