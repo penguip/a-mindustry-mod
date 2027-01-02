@@ -56,9 +56,9 @@ plans: [
     unit: tenacity
     requirements: [
       beepdustry-actinium-wall-large/20
-      beepdustry-chromatic-wall-yellow-large/6
+      beepdustry-chromatic-wall-red-large/8
       beepdustry-knife/20
-      beepdustry-dissent/1
+      beepdustry-peril/1
       beepdustry-razor-edge/4
       beepdustry-ageriolion/1
     ]
