@@ -28,6 +28,7 @@ description:
     - Sail Turbine
     - Tachyon Accelerator
     - Razor Edge
+    - Ageriolion
 ''' 
 size: 3
 category: units
@@ -68,6 +69,7 @@ filter: [
   gravity-suspender
   tachyon-accelerator
   razor-edge
+  ageriolion
 ]
 squareSprite: false
 conductivePower: true
